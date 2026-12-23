@@ -1,0 +1,1 @@
+{"v": 1, "generated_at": "2026-12-23T06:14:36+01:00", "severity": "error", "reasons": ["failed_steps", "critique_failed", "agent_runs_failed", "price_provider_problem", "optional_source_problem"], "failed_step_count": 7, "overdue_reviews": 0}
